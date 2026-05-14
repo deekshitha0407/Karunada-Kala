@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_loading">Consulting Gemini for cultural history…</string>
+    <string name="app_name">Karunada Kala</string>
+    <string name="call_artisan">Call Artisan</string>
+    <string name="error_ai">Could not load cultural details.</string>
+    <string name="nav_feed">Art Feed</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Heritage Map</string>
+    <string name="view_details">View Details</string>
+</resources>

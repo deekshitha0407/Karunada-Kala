@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+string ai_loading
+string app_name
+string call_artisan
+string error_ai
+string nav_feed
+string nav_home
+string nav_map
+string view_details
